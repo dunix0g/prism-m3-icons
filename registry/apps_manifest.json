@@ -1,0 +1,270 @@
+{
+  "schema_version": 1,
+  "calendars": [
+    "com.zui.calendar",
+    "com.google.android.calendar",
+    "com.android.calendar"
+  ],
+  "upstream_icons": {
+    "lawnicons": {
+      "source": "lawnicons",
+      "slug": "lawnicons"
+    },
+    "morphe": {
+      "source": "lawnicons",
+      "slug": "morphe"
+    },
+    "proton_mail": {
+      "source": "simple_icons",
+      "slug": "protonmail"
+    },
+    "play_store": {
+      "source": "simple_icons",
+      "slug": "googleplay"
+    },
+    "apple_music_classical": {
+      "source": "lawnicons",
+      "slug": "apple_music_classical"
+    },
+    "aurora_store": {
+      "source": "lawnicons",
+      "slug": "aurora_store"
+    },
+    "generic_clock": {
+      "source": "lawnicons",
+      "slug": "generic_clock"
+    },
+    "wall_you": {
+      "source": "lawnicons",
+      "slug": "wall_you"
+    },
+    "coolapk": {
+      "source": "lawnicons",
+      "slug": "coolapk"
+    },
+    "native_alpha_plus": {
+      "source": "lawnicons",
+      "slug": "native_alpha_plus"
+    },
+    "generic_calculator_plus_minus_multi_equal": {
+      "source": "lawnicons",
+      "slug": "generic_calculator_plus_minus_multi_equal"
+    },
+    "arcticons_material_you_icons": {
+      "source": "lawnicons",
+      "slug": "arcticons_material_you_icons"
+    },
+    "colorblendr": {
+      "source": "lawnicons",
+      "slug": "colorblendr"
+    },
+    "google_drive": {
+      "source": "simple_icons",
+      "slug": "googledrive"
+    },
+    "gmail": {
+      "source": "simple_icons",
+      "slug": "gmail"
+    },
+    "google": {
+      "source": "simple_icons",
+      "slug": "google"
+    },
+    "google_keep": {
+      "source": "simple_icons",
+      "slug": "googlekeep"
+    },
+    "google_play_games": {
+      "source": "lawnicons",
+      "slug": "google_play_games"
+    },
+    "ankidroid": {
+      "source": "simple_icons",
+      "slug": "anki"
+    },
+    "smartspacer": {
+      "source": "lawnicons",
+      "slug": "smartspacer"
+    },
+    "metrolist": {
+      "source": "lawnicons",
+      "slug": "metrolist"
+    },
+    "microsoft_link_to_windows": {
+      "source": "lawnicons",
+      "slug": "microsoft_link_to_windows"
+    },
+    "microsoft_outlook": {
+      "source": "lawnicons",
+      "slug": "microsoft_outlook"
+    },
+    "moto_smart_connect": {
+      "source": "lawnicons",
+      "slug": "moto_smart_connect"
+    },
+    "trime": {
+      "source": "lawnicons",
+      "slug": "trime"
+    },
+    "native_detector": {
+      "source": "lawnicons",
+      "slug": "native_detector"
+    },
+    "tailscale": {
+      "source": "simple_icons",
+      "slug": "tailscale"
+    },
+    "taptap": {
+      "source": "lawnicons",
+      "slug": "taptap"
+    },
+    "bitwarden": {
+      "source": "simple_icons",
+      "slug": "bitwarden"
+    },
+    "generic_files": {
+      "source": "lawnicons",
+      "slug": "generic_files"
+    },
+    "obtainium": {
+      "source": "lawnicons",
+      "slug": "obtainium"
+    },
+    "thanox": {
+      "source": "lawnicons",
+      "slug": "thanox"
+    },
+    "key_attestation": {
+      "source": "lawnicons",
+      "slug": "key_attestation"
+    },
+    "legado_with_md3": {
+      "source": "lawnicons",
+      "slug": "legado_with_md3"
+    },
+    "shizuku": {
+      "source": "lawnicons",
+      "slug": "shizuku"
+    },
+    "breezy_weather": {
+      "source": "lawnicons",
+      "slug": "breezy_weather"
+    },
+    "fcitx5_for_android": {
+      "source": "lawnicons",
+      "slug": "fcitx5_for_android"
+    },
+    "f_droid": {
+      "source": "simple_icons",
+      "slug": "fdroid"
+    },
+    "ironfox": {
+      "source": "lawnicons",
+      "slug": "ironfox"
+    },
+    "github_store": {
+      "source": "lawnicons",
+      "slug": "github_store"
+    }
+  },
+  "packages": {
+    "com.google.android.apps.antigravity": "antigravity",
+    "com.vivaldi.browser": "vivaldi",
+    "com.google.android.apps.bard": "gemini",
+    "com.openai.chatgpt": "chatgpt",
+    "com.dot.gallery": "gallery",
+    "org.localsend.localsend_app": "localsend",
+    "com.android.settings": "settings",
+    "com.android.chrome": "chrome",
+    "com.lemontea.piliplus": "piliplus",
+    "com.apple.android.music": "apple_music",
+    "com.twitter.android": "x",
+    "com.termux": "termux",
+    "xyz.nextalone.nnngram": "nnngram",
+    "ceui.pixiv.pshaft": "pixshaft",
+    "eu.kanade.tachiyomi.yokai": "yokai",
+    "me.him188.ani": "animeko",
+    "com.ryan.anymex": "anymex",
+    "app.morphe.android.youtube": "youtube",
+    "com.follow.clash": "flclash",
+    "com.artemchep.keyguard": "keyguard",
+    "com.discord": "discord",
+    "com.zui.camera": "camera",
+    "com.miHoYo.hkrpg": "star_rail",
+    "com.YoStarJP.Arknights": "arknights",
+    "com.miHoYo.Nap": "zzz",
+    "com.bluepoch.m.jp.reverse1999.and": "reverse_1999",
+    "com.neowizgames.game.browndust2": "browndust_ii",
+    "com.gryphline.endfield.gp": "endfield",
+    "com.Yostar.AzurpromiliaJP": "azur_promilia",
+    "com.elementagames.silverpalace.google": "silver_palace",
+    "com.smilegate.chaoszero.stove.google": "chaos_zero",
+    "com.lenovo.legionzone": "legion_zone",
+    "com.qimian233.ztool": "ztool",
+    "com.sukisu.nova": "sukisu",
+    "com.eternal.root": "dashroot",
+    "org.matrix.vector.manager": "vector_mgr",
+    "com.netease.uuremote": "uuremote",
+    "com.google.android.apps.agentspace": "gemini_biz",
+    "com.zui.contacts": "contacts",
+    "com.zui.deskclock": "deskclock",
+    "com.zui.gallery": "gallery",
+    "com.zui.recorder": "recorder",
+    "com.zui.safecenter": "safecenter",
+    "com.zui.engine": "minor_mode",
+    "com.aliothmoon.maafw.m9a": "maa_m9a",
+    "com.aliothmoon.maafw.maaend": "maa_end",
+    "com.aliothmoon.maameow": "maa_meow",
+    "com.maafw.mq.vero": "maa_kes",
+    "io.github.sunyink.mfabd2": "maa_bd2",
+    "top.m7a": "maa_m7a",
+    "local.y700.prismicons": "prism_self",
+    "com.google.android.youtube": "youtube",
+    "org.telegram.messenger": "nnngram",
+    "tv.danmaku.bili": "piliplus",
+    "com.android.camera2": "camera",
+    "com.android.deskclock": "deskclock",
+    "com.android.contacts": "contacts",
+    "app.lawnchair.lawnicons": "lawnicons",
+    "app.morphe.manager": "morphe",
+    "ch.protonmail.android": "proton_mail",
+    "com.android.vending": "play_store",
+    "com.apple.android.music.classical": "apple_music_classical",
+    "com.aurora.store": "aurora_store",
+    "com.bnyro.clock": "generic_clock",
+    "com.bnyro.wallpaper": "wall_you",
+    "com.coolapk.market": "coolapk",
+    "com.cylonid.nativealpha": "native_alpha_plus",
+    "com.darkempire78.opencalculator": "generic_calculator_plus_minus_multi_equal",
+    "com.donnnno.arcticons.you": "arcticons_material_you_icons",
+    "com.drdisagree.colorblendr": "colorblendr",
+    "com.google.android.apps.docs": "google_drive",
+    "com.google.android.gm": "gmail",
+    "com.google.android.googlequicksearchbox": "google",
+    "com.google.android.keep": "google_keep",
+    "com.google.android.play.games": "google_play_games",
+    "com.ichi2.anki": "ankidroid",
+    "com.kieronquinn.app.smartspacer": "smartspacer",
+    "com.metrolist.music": "metrolist",
+    "com.microsoft.appmanager": "microsoft_link_to_windows",
+    "com.microsoft.office.outlook": "microsoft_outlook",
+    "com.motorola.mobiledesktop": "moto_smart_connect",
+    "com.osfans.trime": "trime",
+    "com.reveny.nativecheck": "native_detector",
+    "com.tailscale.ipn": "tailscale",
+    "com.taptap": "taptap",
+    "com.x8bit.bitwarden": "bitwarden",
+    "com.zui.filemanager": "generic_files",
+    "dev.imranr.obtainium": "obtainium",
+    "github.tornaco.android.thanos": "thanox",
+    "io.github.vvb2060.keyattestation": "key_attestation",
+    "io.legato.kazusa": "legado_with_md3",
+    "me.zhanghai.android.files": "generic_files",
+    "moe.shizuku.privileged.api": "shizuku",
+    "org.breezyweather": "breezy_weather",
+    "org.fcitx.fcitx5.android": "fcitx5_for_android",
+    "org.fdroid.fdroid": "f_droid",
+    "org.ironfoxoss.ironfox": "ironfox",
+    "zed.rainxch.githubstore": "github_store"
+  }
+}

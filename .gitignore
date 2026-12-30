@@ -1,0 +1,27 @@
+.venv/
+dist/
+state/
+__pycache__/
+*.pyc
+.DS_Store
+
+# Generated Android icon resources (compiled deterministically by tools/compile_icons.py)
+android/.gradle/
+android/local.properties
+android/app/build/
+android/app/src/main/res/drawable/
+android/app/src/main/res/drawable-night/
+android/app/src/main/res/drawable-anydpi-v26/
+android/app/src/main/res/xml/appfilter.xml
+android/app/src/main/res/xml/drawable.xml
+android/app/src/main/assets/appfilter.xml
+
+# Secrets, keystores & binaries
+*.apk
+*.aab
+*.p12
+*.keystore
+*.jks
+*.key
+*.pem
+*.crt

@@ -1,0 +1,8 @@
+# Matugen template configuration for Prism M3 Icons (Linux Hyprland / Quickshell / GTK)
+# Copy this block into ~/.config/matugen/config.toml after copying dist/linux-xdg/Prism-M3-AD2
+# into ~/.local/share/icons/Prism-M3-AD2/
+
+[templates.prism_icons]
+input_path = "./prism-colors.css.tmpl"
+output_path = "~/.local/share/icons/Prism-M3-AD2/colors.css"
+post_hook = "python3 ~/.local/share/icons/Prism-M3-AD2/apply_matugen.py"
