@@ -598,5 +598,17 @@
     "base": "<path d=\"M34 152 V44 L96 108 L158 44 V152 H132 V96 L96 134 L60 96 V152 Z\" fill=\"currentColor\"/>",
     "spark": "<circle cx=\"136\" cy=\"136\" r=\"15\" fill=\"currentColor\"/>",
     "day_spark": ""
+  },
+  "y700_livetheme": {
+    "bbox": [
+      22,
+      22,
+      148,
+      148
+    ],
+    "duo": "<polygon points=\"96,20 162,58 162,134 96,172 30,134 30,58\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"18\"/>",
+    "base": "<path d=\"M26 106 C48 106 58 64 78 64 C98 64 102 128 122 128 C138 128 148 108 166 98\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"22\"/>",
+    "spark": "<circle cx=\"132\" cy=\"64\" r=\"14\" fill=\"currentColor\"/>",
+    "day_spark": ""
   }
 }
